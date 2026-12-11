@@ -1,0 +1,9 @@
+version=14.0.1
+plan=v14-dependencies
+commit=72f1da51e696a499bcc3e7ec02574a739345711f
+go=go version go1.27.4 linux/amd64
+cometbft=0.40.0
+wasmvm=3.0.9
+post_quantum_signing_supported=true
+consensus_activation=separate_governance_and_key_rotation
+dirty=false
